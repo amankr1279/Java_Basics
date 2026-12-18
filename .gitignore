@@ -50,4 +50,5 @@ out/
 ## Miscellaneous
 ##############################
 *.log
-/IMDB/
+/IMDB/.git-backup/
+/IMDB/HELP.md

@@ -1,0 +1,16 @@
+{
+  "title": "Star Wars: Episode IV - A New Hope",
+  "year": 1977,
+  "description": "Luke Skywalker leaves his desert home and joins Obi-Wan Kenobi, Han Solo and the Rebel Alliance to rescue Princess Leia and destroy the Galactic Empire's planet-killing Death Star.",
+  "director": "George Lucas",
+  "rating": 8.6,
+  "popularity": 0.0,
+  "genre": ["action", "adventure", "fantasy"],
+  "stars": [
+    "Mark Hamill",
+    "Harrison Ford",
+    "Carrie Fisher",
+    "Peter Cushing",
+    "Alec Guinness"
+  ]
+}

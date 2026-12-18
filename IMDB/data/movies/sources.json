@@ -1,0 +1,31 @@
+{
+  "retrievedOn": "2026-11-02",
+  "endpoint": "POST http://localhost:8080/movies",
+  "notes": {
+    "stars": "First five actors in IMDb's verified credit order.",
+    "genre": "Up to three main genres, stored in lowercase to match existing records. Genres are categories rather than a popularity ranking.",
+    "rating": "IMDb user rating shown in web search results retrieved on this date; ratings may change.",
+    "popularity": "0.0 is the application's default. No popularity metric or scale is defined in this project.",
+    "description": "Original short summaries based on the cited plot descriptions.",
+    "usage": "Each movie JSON is a separate POST request body. This sources file is metadata and must not be posted. POST creates a new record on each call; check existing records before reusing a payload."
+  },
+  "movies": [
+    {
+      "payload": "blade-runner-1982.json",
+      "details": "https://www.imdb.com/title/tt0083658/",
+      "cast": "https://www.imdb.com/title/tt0083658/fullcredits/"
+    },
+    {
+      "payload": "star-wars-a-new-hope-1977.json",
+      "details": "https://www.starwars.com/films/star-wars-episode-iv-a-new-hope",
+      "rating": "https://www.imdb.com/title/tt0076759/ratings/",
+      "cast": "https://www.imdb.com/title/tt0076759/fullcredits/"
+    },
+    {
+      "payload": "the-godfather-1972.json",
+      "details": "https://www.imdb.com/title/tt0068646/",
+      "cast": "https://www.imdb.com/title/tt0068646/fullcredits/",
+      "studio": "https://www.paramountpictures.com/movies/the-godfather"
+    }
+  ]
+}
